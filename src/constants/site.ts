@@ -134,7 +134,9 @@ export const footerColumns: { title: string; links: NavLink[] }[] = [
       { label: "Success Stories", href: "#testimonials" },
       { label: "FAQ", href: "#faq" },
       { label: "Get the App", href: "#download" },
-      // TODO: add Blogs, Privacy Policy and Terms once those pages exist.
+      { label: "Privacy Policy", href: "/privacy/" },
+      { label: "Delete Account", href: "/delete-account/" },
+      // TODO: add Blogs and Terms once those pages exist.
     ],
   },
 ];

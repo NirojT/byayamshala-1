@@ -25,6 +25,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.7,
     },
+    ...["privacy", "delete-account"].map((page) => ({
+      url: `${siteConfig.url}/${page}/`,
+      lastModified: new Date("2026-11-28T00:00:00Z"),
+      changeFrequency: "yearly" as const,
+      priority: 0.2,
+    })),
     ...blogPosts.map((post) => ({
       url: `${siteConfig.url}/blog/${post.slug}/`,
       lastModified: new Date(`${post.published}T00:00:00Z`),
