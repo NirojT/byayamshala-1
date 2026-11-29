@@ -43,3 +43,21 @@ next-env.d.ts
 # hero video sources & intermediates (finals live in public/videos)
 /scripts/hero-video/clips/
 /scripts/hero-video/.tmp/
+
+# lockfiles: this project uses npm (package-lock.json)
+yarn.lock
+pnpm-lock.yaml
+
+# editors & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+Thumbs.db
+
+# logs
+*.log
+
+# local tooling output
+/graphify-out/
+.claude/settings.local.json
