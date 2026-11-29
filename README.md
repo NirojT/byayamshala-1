@@ -37,6 +37,7 @@ src/
   and become Tailwind classes (`bg-primary`, `rounded-card`, ...). Update them from Figma.
 - Import UI primitives from `@/components/ui`.
 - Static export: no API routes, server actions, or request-time data.
+- Live chat (`src/components/chat`, `src/lib/chat`): talks straight to the backend from the browser. Set `NEXT_PUBLIC_API_URL` at build time (see `.env.example`), and add the site's origin to the backend's `FRONTEND_URLS`. The chat panel, the socket library and LiveKit load only when used.
 
 ## SEO & launch checklist
 

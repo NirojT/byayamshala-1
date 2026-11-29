@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans, Roboto } from "next/font/google";
+import { ChatWidget } from "@/components/chat/ChatWidget";
 import { Footer, Header } from "@/components/layout";
 import { Providers } from "@/components/motion/Providers";
 import { ScrollProgress } from "@/components/motion/ScrollProgress";
@@ -130,6 +131,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />
+          <ChatWidget />
         </Providers>
       </body>
     </html>
