@@ -15,13 +15,14 @@ export default function PrivacyPage() {
     <LegalPage
       title="Privacy Policy"
       intro={`What ${siteConfig.legalName} collects when you use this website or the Byayamshala app, why we need it, who else handles it, and how to have it deleted.`}
-      updated="2026-11-28"
+      updated="2026-12-04"
     >
       <LegalHeading>Who we are</LegalHeading>
       <LegalText>
         {siteConfig.legalName} is a gym and online coaching service at {siteConfig.address.street},{" "}
         {siteConfig.address.locality}, {siteConfig.address.region}, Nepal. We run this website and the Byayamshala mobile
-        app for Android and iPhone. For anything about your data, write to{" "}
+        app for Android and iPhone, which people use from many countries. We are the controller of the personal data
+        described here. For anything about your data, write to{" "}
         <LegalLink href={mail}>{siteConfig.email}</LegalLink> or call {siteConfig.phone.display}.
       </LegalText>
 
@@ -66,6 +67,15 @@ export default function PrivacyPage() {
         ]}
       />
 
+      <LegalHeading>Where your data is processed</LegalHeading>
+      <LegalText>
+        We are based in Nepal, and the app is available worldwide. Your information is stored on our servers and with the
+        services listed above, which may be in Nepal, India, the United States, the European Union or other countries.
+        Wherever you live, we protect it the same way: encrypted in transit, seen only by the people who need it, and
+        handled by providers bound by their own data protection terms. By using the app from outside Nepal, you
+        understand that your information is transferred to and processed in these countries.
+      </LegalText>
+
       <LegalHeading>How long we keep it</LegalHeading>
       <LegalText>
         We keep your account for as long as you’re a member or until you delete it. When an account is deleted, we
@@ -87,6 +97,17 @@ export default function PrivacyPage() {
           </>,
         ]}
       />
+
+      <LegalHeading>Your rights</LegalHeading>
+      <LegalText>
+        Wherever you live, you can ask us to show you the data we hold about you, correct it, give you a copy, delete
+        it, or stop using it for a purpose. Write to <LegalLink href={mail}>{siteConfig.email}</LegalLink> and we’ll
+        answer within 30 days. Depending on where you live, you may have further rights under local law, such as the
+        GDPR in the European Union and United Kingdom, the Privacy Act in Australia, PIPEDA in Canada, or US state laws
+        such as the CCPA in California. We honour those rights. We don’t sell or share your personal information for
+        advertising. If you’re not happy with our answer, you can complain to the data protection authority where you
+        live.
+      </LegalText>
 
       <LegalHeading>Security</LegalHeading>
       <LegalText>

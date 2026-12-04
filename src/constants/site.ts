@@ -134,8 +134,7 @@ export const footerColumns: { title: string; links: NavLink[] }[] = [
       { label: "Success Stories", href: "#testimonials" },
       { label: "FAQ", href: "#faq" },
       { label: "Get the App", href: "#download" },
-      { label: "Privacy Policy", href: "/privacy/" },
-      { label: "Delete Account", href: "/delete-account/" },
+      // Privacy Policy (/privacy/) and Delete Account (/delete-account/) are live but deliberately unlinked: reach them by URL (app stores link to them).
       // TODO: add Blogs and Terms once those pages exist.
     ],
   },
